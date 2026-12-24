@@ -3,7 +3,7 @@
 @font-face{font-family:Jakarta;src:url(jakarta.woff2) format("woff2");font-weight:200 800;font-display:swap}
 :root{--p:#879AF8;--pale:#E4E9FF;--ink:#1A1A1A;--w:#fff;--y:#FFD84D;--out:cubic-bezier(.23,1,.32,1);--pad:clamp(20px,4vw,64px);--r:32px}
 *{box-sizing:border-box;margin:0;padding:0}
-html{-webkit-text-size-adjust:100%;scroll-padding-top:90px}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:116px}
 body{font:500 17px/1.55 Jakarta,system-ui,sans-serif;color:var(--ink);background:var(--w);-webkit-font-smoothing:antialiased;overflow-x:clip}
 a{color:inherit;text-decoration:none}ul,ol{list-style:none}img,svg{display:block}button,input,select{font:inherit;color:inherit}
 h1,h2,h3{font-family:Unbounded,sans-serif;font-weight:500;letter-spacing:-.045em;line-height:1.04;text-wrap:balance}
@@ -200,3 +200,16 @@ dialog .x{position:absolute;right:16px;top:16px;width:44px;height:44px;border-ra
 .story.flat .tally{display:none}.story.flat .pos,.story.flat .fix{visibility:visible}.story.flat .two-h{display:block}.story.flat .pos{margin-top:12px}
 .w5 .pic:not(.shot){background:#000}.w5 .pic:not(.shot) img{object-fit:contain}
 .board li.nx{color:var(--ink);font-weight:600;font-size:16px}
+
+/* quick ways out */
+.skip{position:absolute;right:var(--pad);bottom:34px;z-index:4;display:flex;align-items:center;gap:8px;background:var(--ink);color:#fff;font-weight:700;font-size:17px;border-radius:99px;padding:15px 24px;transition:opacity .25s,background .18s,color .18s}.skip svg{width:20px}.skip .sm{display:none}.skip:active{transform:scale(.96)}
+@media(hover:hover){.skip:hover{background:var(--y);color:var(--ink)}}
+.dock{display:none}.sub b{font-weight:800}
+@media(max-width:860px){
+.skip{right:16px;top:18px;bottom:auto;padding:11px 16px;font-size:15px}.skip .lg{display:none}.skip .sm{display:inline}.skip svg{width:18px}
+.tally{left:16px;top:16px;bottom:auto;transform:none;font-size:15px;padding:7px 16px 7px 8px;gap:8px}.tally img{width:30px}
+.dock{position:fixed;z-index:45;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border-radius:22px;padding:6px;font-weight:700;font-size:12.5px;box-shadow:0 14px 34px -12px rgba(20,24,70,.55);transform:translateY(140%);visibility:hidden;transition:transform .4s var(--out),visibility .4s}
+.dock.on{transform:none;visibility:visible}.dock a{display:grid;justify-items:center;gap:3px;padding:8px 0 7px;border-radius:17px}.dock a:active{background:var(--pale)}.dock .w{background:var(--y)}.dock svg{width:23px}
+.how .log{padding-bottom:118px}footer .leg{padding-bottom:110px}}
+@media(prefers-reduced-motion:reduce){.dock,.skip{transition:none}}
+.story.flat .skip{display:none}
