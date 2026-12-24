@@ -65,3 +65,7 @@
 @media(prefers-reduced-motion:reduce){.sfc{transition:none}}
 .letter .fc .hand{font-size:clamp(24px,2vw,32px);margin:0}.fcw{padding:0 var(--pad)}.fcw .fc{margin-top:10px}.all10{display:none}
 @media(max-width:860px){.gr.few .jb:nth-child(n+5){display:none}.gr.few+.all10{display:flex;justify-content:center;align-items:center;width:calc(100% - 2*var(--pad));margin:16px var(--pad) 0;height:58px;border:2px solid var(--ink);border-radius:99px;background:none;font-weight:700;cursor:pointer}}
+
+.rate{padding:0 var(--pad);margin-top:10px;font-size:15px;color:#4d5160}.prf .rate{padding:0;max-width:none!important;margin:-40px 0 50px!important;font-size:15px!important}
+.fpick{position:fixed;z-index:80;right:12px;top:50%;transform:translateY(-50%);display:grid;justify-items:center;gap:3px;background:var(--ink);color:#fff;border-radius:26px;padding:12px 8px;font:600 14px system-ui,sans-serif;box-shadow:0 14px 34px -14px rgba(0,0,0,.6)}.fpick span{writing-mode:vertical-rl;rotate:180deg;margin-bottom:6px;white-space:nowrap}.fpick a{width:36px;height:36px;border-radius:50%;display:grid;place-items:center}.fpick [aria-current]{background:var(--y);color:var(--ink)}
+@media(max-width:860px){.fpick{right:auto;left:50%;top:auto;transform:translateX(-50%);display:flex;border-radius:99px;padding:5px 6px 5px 14px;bottom:calc(84px + env(safe-area-inset-bottom));font-size:13px}.fpick span{writing-mode:horizontal-tb;rotate:0deg;margin:0 6px 0 0}.fpick a{width:32px;height:36px}}

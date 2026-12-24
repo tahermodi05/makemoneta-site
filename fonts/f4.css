@@ -1,0 +1,6 @@
+@font-face{font-family:Unbounded;src:url(baloo2-latin-ext.woff2) format("woff2");font-weight:200 900;font-display:swap;size-adjust:126%;unicode-range:U+0100-02FF,U+1E00-1EFF,U+2020,U+20A0-20C0;}
+@font-face{font-family:Unbounded;src:url(baloo2-latin.woff2) format("woff2");font-weight:200 900;font-display:swap;size-adjust:126%;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212;}
+@font-face{font-family:Jakarta;src:url(aneklatin-latin-ext.woff2) format("woff2");font-weight:200 800;font-display:swap;size-adjust:106%;unicode-range:U+0100-02FF,U+1E00-1EFF,U+2020,U+20A0-20C0;}
+@font-face{font-family:Jakarta;src:url(aneklatin-latin.woff2) format("woff2");font-weight:200 800;font-display:swap;size-adjust:106%;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212;}
+h1,h2,h3,.names b,.say2 p,.calc output,.sum b,.top1 dt,.sheet header b,.flips b,.big3 b,.cl .nx,footer .top>p,.site h4{letter-spacing:-.022em!important;line-height:0.98!important;font-weight:800!important}
+.jb h3,.jb{--hf:800 31px/1.05 Unbounded}.wd2 ol li::before{font-weight:800!important;letter-spacing:0}
