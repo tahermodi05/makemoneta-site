@@ -18,13 +18,13 @@ p{text-wrap:pretty}
 
 .nav{position:fixed;inset:14px var(--pad) auto;z-index:50;display:flex;align-items:center;justify-content:space-between;background:var(--w);border-radius:99px;padding:8px 8px 8px 24px;transition:transform .4s var(--out)}
 .nav.up{transform:translateY(-90px)}
-.nav img{height:27px;width:auto}
+.nav img{height:32px;width:auto}
 .nav ul{display:flex;gap:32px;font-size:15px;font-weight:600}
 .nav li a{position:relative;padding:8px 0}
 .nav li a::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:2px;background:var(--ink);transform:scaleX(0);transform-origin:right;transition:transform .3s var(--out)}
 @media(hover:hover){.nav li a:hover::after{transform:scaleX(1);transform-origin:left}}
 .nav .btn{height:46px;padding:0 22px;font-size:15px}
-@media(max-width:860px){.nav ul{display:none}.nav{padding-left:18px}.nav img{height:24px}}
+@media(max-width:860px){.nav ul{display:none}.nav{padding-left:18px}.nav img{height:29px}}
 
 .hero{position:relative;height:100svh;min-height:620px;background:var(--p);overflow:hidden}
 .hero .in{position:relative;z-index:2;padding:clamp(116px,17vh,170px) var(--pad) 0;pointer-events:none}

@@ -1,5 +1,5 @@
 .nav ul{margin:0 auto}.th{width:46px;height:46px;border-radius:50%;border:0;background:var(--pale);color:var(--ink);display:grid;place-items:center;cursor:pointer;margin-right:8px;flex:none}.th svg{width:22px}.th .su,[data-theme=dark] .th .mo{display:none}[data-theme=dark] .th .su{display:block}
-@media(max-width:860px){.nav .lg-l{display:none}.th{margin-left:auto;width:40px;height:40px;margin-right:6px}.nav:has(.th) img{height:20px}.nav:has(.th) .btn{height:42px;padding:0 16px}}
+@media(max-width:860px){.nav .lg-l{display:none}.th{margin-left:auto;width:40px;height:40px;margin-right:6px}.nav:has(.th) img{height:24px}.nav:has(.th) .btn{height:42px;padding:0 16px}}
 /* story 2: progress, tap button, play again */
 .prog{position:absolute;z-index:4;left:var(--pad);top:clamp(92px,12vh,112px);width:min(420px,50vw);display:flex;gap:6px}.prog i{flex:1;height:6px;border-radius:9px;background:rgba(26,26,26,.18);overflow:hidden}.prog b{display:block;height:100%;border-radius:9px;background:var(--ink);transform:scaleX(0);transform-origin:0 50%}
 [data-story="2"] .cap{top:clamp(118px,16.500vh,158px)}
@@ -30,3 +30,4 @@
 [data-theme=dark] .prog i{background:rgba(255,255,255,.24)}[data-theme=dark] .story{background:#10132b}
 [data-theme=dark] .jb.w5,[data-theme=dark] .jb[class*=w5]{--bg:#1e2030}
 @media(hover:hover){[data-theme=dark] .btn:hover,[data-theme=dark] .skip:hover{color:#1A1A1A}[data-theme=dark] .btn.y:hover{background:#fff}}
+@media(max-width:375px){.nav{padding-left:14px}.nav:has(.th) img{height:20px}.nav:has(.th) .btn{padding:0 12px;font-size:14px}.th{width:36px;height:36px}}
